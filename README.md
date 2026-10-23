@@ -21,7 +21,7 @@ Right now I'm working through Linux and networking fundamentals on TryHackMe, th
 ## Currently
 
 - **Master of Cyber Security at ECU** — Semester 2, 2026: Cyber Security, Computer Networks and Security, Scripting Languages
-- **Home lab** — Kali Linux VM, SSH, network segmentation; Raspberry Pi and WireGuard next
+- **Home lab** — Kali Linux VM, key-only SSH to my Mac over Tailscale, network segmentation
 - **Hands-on practice** — TryHackMe (Linux fundamentals, network services, Nmap), KC7 (KQL threat hunting), CyLab/picoCTF
 - **Notes** — an Obsidian vault for private study notes, and a public learning log for the write-ups worth sharing
 
@@ -38,6 +38,14 @@ Right now I'm working through Linux and networking fundamentals on TryHackMe, th
 ---
 
 ## Projects
+
+### Security
+
+| Project | Focus | Stack |
+|---|---|---|
+| [Secure Remote SSH — Tailscale + Termius](https://github.com/Jcma14/secure-remote-ssh-tailscale) | iPhone → Mac remote access with no exposed ports, host fingerprint checks and key-only SSH, verified from macOS logs | Tailscale · OpenSSH · Termius · macOS |
+
+### QA and test automation
 
 Built during the QA Engineering bootcamp at TripleTen.
 
