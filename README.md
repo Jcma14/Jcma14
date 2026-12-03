@@ -43,6 +43,7 @@ Right now I'm working through Linux and networking fundamentals on TryHackMe, th
 
 | Project | Focus | Stack |
 |---|---|---|
+| [Home Network Isolation Testing](https://github.com/Jcma14/home-network-isolation-testing) | Tested my router's Main, Guest and IoT Wi-Fi networks to prove they're isolated, including an nmap false positive traced with `--reason` and TTL | nmap · ping · GL.iNet Flint 2 |
 | [Secure Remote SSH — Tailscale + Termius](https://github.com/Jcma14/secure-remote-ssh-tailscale) | iPhone → Mac remote access with no exposed ports, host fingerprint checks and key-only SSH, verified from macOS logs | Tailscale · OpenSSH · Termius · macOS |
 
 ### QA and test automation
